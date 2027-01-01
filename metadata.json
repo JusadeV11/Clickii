@@ -1,0 +1,6 @@
+{
+  "name": "Click — Autonomous Smartphone Assistant",
+  "description": "Turn plain-English goals into visible, controllable multi-step smartphone actions across any app using your own API key.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
