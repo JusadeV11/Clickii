@@ -2,7 +2,6 @@
   "appId": "com.click.assistant",
   "appName": "Click",
   "webDir": "dist",
-  "bundledWebRuntime": false,
   "server": {
     "androidScheme": "https"
   },
